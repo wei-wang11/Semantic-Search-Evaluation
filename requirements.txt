@@ -12,7 +12,7 @@ requests==2.32.3
 packaging==25.0
 python-dateutil==2.9.0.post0
 pytz==2025.2
-pyarrow==19.0.1
+pyarrow==23.0.1
 
 # Hugging Face and Transformers
 sentence-transformers==4.1.0
